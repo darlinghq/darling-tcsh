@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/tcsh/tree/tcsh-69
+https://github.com/apple-oss-distributions/tcsh/tree/tcsh-75
 
 ## Updating Source
 
